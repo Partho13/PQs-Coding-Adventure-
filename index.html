@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PQ's Coding Adventure</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: #0d1117;
+      color: #e6edf3;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      line-height: 1.6;
+      padding: 20px;
+      display: flex;
+      justify-content: center;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 700px;
+      margin-top: 30px;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 40px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid #30363d;
+    }
+
+    h1 {
+      font-size: 2.2rem;
+      color: #58a6ff;
+      letter-spacing: 1px;
+    }
+
+    h2 {
+      font-size: 1.4rem;
+      margin-bottom: 16px;
+      color: #8b949e;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+    }
+
+    .games-list {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    .game-card {
+      background-color: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 8px;
+      padding: 18px 22px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      transition: border-color 0.2s, transform 0.2s;
+    }
+
+    .game-card:hover {
+      border-color: #58a6ff;
+      transform: translateY(-2px);
+    }
+
+    .game-link {
+      color: #e6edf3;
+      text-decoration: none;
+      font-size: 1.25rem;
+      font-weight: bold;
+      display: block;
+      width: 100%;
+    }
+
+    .game-link:hover {
+      color: #58a6ff;
+    }
+
+    .play-badge {
+      background-color: #238636;
+      color: #ffffff;
+      font-size: 0.85rem;
+      font-weight: bold;
+      padding: 6px 14px;
+      border-radius: 20px;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+
+    .play-badge:hover {
+      background-color: #2ea043;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <h1>PQ's Coding Adventure</h1>
+    </header>
+
+    <main>
+      <section id="current-games">
+        <h2>Current Games</h2>
+        
+        <div class="games-list">
+          
+          <!-- Game 1 -->
+          <div class="game-card">
+            <a href="https://partho13.github.io/neondrop/" class="game-link" target="_blank" rel="noopener noreferrer">
+              Rythm Drop
+            </a>
+            <a href="https://partho13.github.io/neondrop/" class="play-badge" target="_blank" rel="noopener noreferrer">
+              Play
+            </a>
+          </div>
+
+          <!-- Game 2 -->
+          <div class="game-card">
+            <a href="https://partho13.github.io/TankWars/" class="game-link" target="_blank" rel="noopener noreferrer">
+              Tank Wars
+            </a>
+            <a href="https://partho13.github.io/TankWars/" class="play-badge" target="_blank" rel="noopener noreferrer">
+              Play
+            </a>
+          </div>
+
+        </div>
+      </section>
+    </main>
+  </div>
+
+</body>
+</html>
